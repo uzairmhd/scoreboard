@@ -1,6 +1,39 @@
-<html>
-    <head></head>
-    <body>
-        Hi
-    </body>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basketball Scoreboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="team" id="teamA">
+            <h2>HOME</h2>
+            <div class="score" id="score-a">0</div>
+            <div class="buttons">
+                <button onclick="addPointsA(1)">+1</button>
+                <button onclick="addPointsA(2)">+2</button>
+                <button onclick="addPointsA(3)">+3</button>
+            </div>
+        </div>
+        <div class="team" id="teamB">
+            <h2>GUEST</h2>
+            <div class="score" id="score-b">0</div>
+            <div class="buttons">
+                <button onclick="addPointsB(1)">+1</button>
+                <button onclick="addPointsB(2)">+2</button>
+                <button onclick="addPointsB(3)">+3</button>
+            </div>
+        </div>
+    </div>
+    <div class="reset-container">
+        <button class="reset-btn" onclick="resetScores()">NEW GAME</button>
+    </div>
+    <script src="script.js"></script>
+</body>
 </html>
